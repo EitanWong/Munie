@@ -35,7 +35,7 @@ jobs:
           fi
       - name: Record toolchain
         run: xcodebuild -version && swift --version
-      - uses: actions/setup-node@60edb5dd545a775178f52524783378180af0d1f8 # v4.0.2
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '22'
       - name: Validate source, tests, smoke and all Apple platform builds
